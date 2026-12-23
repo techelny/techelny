@@ -1,19 +1,12 @@
-ELNY Tecnologia
+# ELNY Educação
 
-A ELNY Tecnologia desenvolve experiências e soluções digitais para empresas que querem construir uma presença profissional na internet.
+**Conhecimento abre portas. E também pode ser grátis.**
 
-Começamos com criação e manutenção de sites, com uma visão de longo prazo voltada para soluções web cada vez mais completas.
+A ELNY agora é a ELNY Educação: um portal gratuito para aprender passo a passo, com explicações curtas, exercícios corrigidos na hora e sem cadastro.
 
-🚀 O que fazemos?
+- [ELNY Matemática](https://lellisjr88.github.io/tabuada/)
+- [ELNY Informática](https://lellisjr88.github.io/informatica/)
 
-🌐 Criação de sites:
-Sites modernos, responsivos e personalizados para empresas e profissionais.
+Acesse: **https://lellisjr88.github.io/**
 
-🔧 Manutenção e evolução
-Atualizações, correções, melhorias, segurança e suporte contínuo.
-
-⚡ Performance
-Desenvolvimento pensando em velocidade, experiência do usuário e boas práticas.
-
-📱 Experiências responsivas
-Projetos preparados para funcionar bem em computadores, tablets e smartphones.
+O código do projeto fica em [github.com/lellisjr88](https://github.com/lellisjr88).
